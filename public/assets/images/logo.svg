@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="himsGreenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05bc78"/>
+      <stop offset="100%" stop-color="#009c62"/>
+    </linearGradient>
+    <filter id="whiteGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="#ffffff" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Green Rounded Square Background -->
+  <rect width="100" height="100" rx="24" fill="url(#himsGreenBg)"/>
+
+  <!-- Glowing EKG + People Metrics Graphic -->
+  <g filter="url(#whiteGlow)">
+    <!-- Base Sweeping EKG Line -->
+    <path d="M 16 53 
+             L 25 53 
+             L 34 20 
+             L 43.5 65 
+             L 48 48 
+             L 52 53.5 
+             C 58 56.5, 68 60.5, 84 63.5" 
+          fill="none" 
+          stroke="#ffffff" 
+          stroke-width="3.8" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+
+    <!-- Pulse Node Circles with Center Hole -->
+    <circle cx="25" cy="53" r="3.2" fill="#00a86b" stroke="#ffffff" stroke-width="2.2"/>
+    <circle cx="43.5" cy="65" r="3.2" fill="#00a86b" stroke="#ffffff" stroke-width="2.2"/>
+    <circle cx="52" cy="53.5" r="3.2" fill="#00a86b" stroke="#ffffff" stroke-width="2.2"/>
+
+    <!-- 3 People / Productivity Data Columns -->
+    <!-- Person 1 (Left) -->
+    <circle cx="58.5" cy="38" r="3.2" fill="#ffffff"/>
+    <rect x="55.5" y="44" width="6" height="14" rx="2.5" fill="#ffffff"/>
+
+    <!-- Person 2 (Center - Tallest) -->
+    <circle cx="69" cy="28.5" r="3.5" fill="#ffffff"/>
+    <rect x="66" y="35" width="6.5" height="26" rx="2.8" fill="#ffffff"/>
+
+    <!-- Person 3 (Right) -->
+    <circle cx="79" cy="39.5" r="3.2" fill="#ffffff"/>
+    <rect x="76" y="45.5" width="6" height="17" rx="2.5" fill="#ffffff"/>
+  </g>
+</svg>
+
